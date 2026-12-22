@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this academic project, please cite its authors and the original technical report."
+title: "Thermal selection and optimization of a plate-fin heat sink for an NVIDIA GeForce RTX 5090"
+type: software
+authors:
+  - family-names: "Aguilera Van Cauwlaert"
+    given-names: "Facundo"
+    affiliation: "Instituto Tecnológico de Buenos Aires"
+  - family-names: "Alemañy"
+    given-names: "Martín"
+    affiliation: "Instituto Tecnológico de Buenos Aires"
+  - family-names: "Scigliano"
+    given-names: "María del Pilar"
+    affiliation: "Instituto Tecnológico de Buenos Aires"
+abstract: "Commercial plate-fin heat sink selection and numerical mass optimization using a coupled finite volume solid conduction and air energy balance model in MATLAB."
+keywords:
+  - MATLAB
+  - finite volume method
+  - heat transfer
+  - thermal management
+  - GPU cooling
+  - heat sink optimization

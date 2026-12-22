@@ -1,0 +1,14 @@
+# MATLAB autosaves and generated timestamped simulation outputs
+*.asv
+*.m~
+*.mlx~
+.matlab/
+slprj/
+matlab/Resultados_Teertstra/
+matlab/Resultados_FVM/
+
+# Local editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
