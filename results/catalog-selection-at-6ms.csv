@@ -1,0 +1,11 @@
+model,mass_g,Re_D,Re_star,Bi_times_1e4,R_sink_K_per_W,T_GPU_C,T_air_out_C,flow_CFM,friction_pressure_drop_Pa,status_at_85_C
+Boyd_74535,281.3,1607,27.55,1.59,0.2983,128.03,68.73,17.1,22.9,Fails thermal requirement
+Boyd_83245,353.0,899,7.10,1.26,0.1634,89.26,68.33,17.3,73.1,Fails thermal requirement
+Boyd_83250,452.9,965,8.08,1.48,0.1416,82.98,62.25,21.1,63.5,Selected
+Boyd_78440,484.9,2245,46.48,1.32,0.1711,91.45,47.79,45.0,11.7,Fails thermal requirement
+Boyd_74925,530.6,2187,43.89,1.43,0.1618,88.78,47.59,45.8,12.4,Fails thermal requirement
+Boyd_82030,813.0,1788,28.66,2.70,0.1662,90.05,52.38,33.2,18.5,Fails thermal requirement
+Boyd_82260,907.1,2727,68.04,,,,,56.6,,Outside model domain (Re_D)
+Boyd_83240,704.5,1968,33.33,1.38,0.1615,88.70,47.67,45.5,15.3,Fails thermal requirement
+Boyd_82525,983.5,3759,132.2,,,,,75.5,,Outside model domain (Re_D and Re_star)
+Boyd_82070,1047.3,2419,50.46,,,,,45.9,,Outside model domain (Re_D)

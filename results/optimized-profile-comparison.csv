@@ -1,0 +1,4 @@
+variant,fin_count,width_mm,cut_length_mm,base_thickness_mm,fin_height_mm,total_height_mm,mass_g,R_sink_K_per_W,T_GPU_C,T_base_C,T_air_out_C,minimum_channel_velocity_m_per_s,flow_CFM,friction_pressure_drop_Pa
+Catalog,40,101.22,105,6.40,25.81,32.21,452.9,0.14864,85.00,77.73,65.21,5.413,19.07,57.29
+Base machining only,40,101.22,105,3.05,25.81,28.86,356.8,0.14724,84.60,77.33,65.21,5.328,19.07,57.29
+Optimized FVM,40,101.22,105,3.05,25.60,28.65,354.6,0.14829,84.90,77.63,65.46,5.391,18.91,57.35

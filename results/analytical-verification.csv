@@ -1,0 +1,4 @@
+mesh,nx,ny_base,ny_fin,solid_volumes,R_analytical_cell_K_per_W,relative_error_percent
+Search,30,4,20,720,3.261404,0.01760
+Fine,80,12,60,5760,3.261404,0.001956
+Refined,120,16,90,12720,3.261404,0.000869
